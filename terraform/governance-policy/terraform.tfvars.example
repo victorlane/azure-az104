@@ -1,0 +1,13 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+name_prefix       = "az104-gov"
+location          = "West Europe"
+allowed_locations = ["westeurope", "northeurope"]
+
+# Leave false unless you've elevated your access to manage Management Groups at
+# tenant root scope (Entra ID > Properties > "Access management groups").
+create_management_groups = false
+
+monthly_budget_amount = 100
+budget_start_date     = "2026-09-01T00:00:00Z" # must be the 1st of a month, UTC
+budget_alert_emails   = ["you@example.com"]

@@ -1,0 +1,7 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+tenant_domain   = "yourtenant.onmicrosoft.com"
+
+name_prefix = "az104-identity"
+location    = "West Europe"
+
+user_display_names = ["Alice Admin", "Bob Reader"]

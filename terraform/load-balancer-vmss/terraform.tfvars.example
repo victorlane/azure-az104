@@ -1,0 +1,14 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+name_prefix = "az104-lb"
+location    = "West Europe"
+zones       = ["1", "2", "3"]
+
+vm_size        = "Standard_B1s"
+instance_count = 2
+autoscale_min  = 2
+autoscale_max  = 5
+
+admin_username = "azureuser"
+# Generate with: ssh-keygen -t rsa -b 4096
+ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQ... your-email@example.com"

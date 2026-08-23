@@ -1,0 +1,13 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+name_prefix      = "az104-storage"
+location         = "West Europe"
+replication_type = "LRS"
+
+# Add your own workstation's public IP here if you want to test access from outside the VNet,
+# e.g. via `curl ifconfig.me` to find it.
+allowed_ip_addresses = ["203.0.113.10"]
+
+# SAS validity window (RFC3339). Keep it short-lived.
+sas_start  = "2026-01-01T00:00:00Z"
+sas_expiry = "2026-01-02T00:00:00Z"

@@ -1,0 +1,10 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+name_prefix = "az104-net"
+location    = "West Europe"
+
+# Basic SKU Bastion is ~$140/month even idle. Set to false if you just want to see
+# the peering/NSG/UDR/DNS topology without paying for it.
+enable_bastion = true
+
+blocked_address_prefix = "192.168.0.0/16"

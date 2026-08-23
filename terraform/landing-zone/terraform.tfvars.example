@@ -1,0 +1,29 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+tenant_domain   = "yourtenant.onmicrosoft.com"
+
+workload    = "az104lz"
+environment = "prod"
+location    = "West Europe"
+
+hub_address_space   = "10.100.0.0/16"
+spoke_address_space = "10.101.0.0/16"
+
+# Azure Firewall Standard is ~$1.25/hour + data processing (~$900+/month if left
+# running). Keep false unless you specifically want to see/test the firewall path.
+enable_firewall = false
+
+# Basic SKU Bastion is ~$140/month even idle.
+enable_bastion = true
+
+# Requires elevated access at tenant root scope — see README.
+create_management_groups = false
+
+admin_group_members = []
+
+allowed_locations = ["westeurope", "northeurope"]
+
+monthly_budget_amount = 250
+budget_start_date     = "2026-09-01T00:00:00Z" # must be the 1st of a month, UTC
+budget_alert_emails   = ["you@example.com"]
+
+log_retention_days = 30

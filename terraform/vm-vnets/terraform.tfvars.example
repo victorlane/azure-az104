@@ -1,0 +1,27 @@
+# Azure regions for the VMs (can be the same or different)
+location1 = "West Europe"
+location2 = "North Europe"
+
+# VM names
+vm1_name = "playground-vm1"
+vm2_name = "playground-vm2"
+
+# VM size
+vm_size = "Standard_B1s"
+
+# Admin username for the VMs
+admin_username = "azureuser"
+
+# Generate with: ssh-keygen -t rsa -b 4096
+ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQ... your-email@example.com"
+
+# Network configuration
+vm1_vnet_cidr   = "10.1.0.0/16"
+vm1_subnet_cidr = "10.1.1.0/24"
+vm2_vnet_cidr   = "10.2.0.0/16"
+vm2_subnet_cidr = "10.2.1.0/24"
+
+# Environment tag
+environment = "playground"
+
+subscription_id = "00000000-0000-0000-0000-000000000000" # replace with your own subscription ID

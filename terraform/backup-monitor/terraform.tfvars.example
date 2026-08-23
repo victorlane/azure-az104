@@ -1,0 +1,14 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+name_prefix = "az104-bkup"
+location    = "West Europe"
+
+vm_size        = "Standard_B1s"
+admin_username = "azureuser"
+# Generate with: ssh-keygen -t rsa -b 4096
+ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQ... your-email@example.com"
+
+backup_storage_redundancy = "LocallyRedundant"
+backup_timezone           = "W. Europe Standard Time"
+
+alert_email = "you@example.com"
